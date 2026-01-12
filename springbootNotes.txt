@@ -1,0 +1,69 @@
+Spring Boot : Spring application development by reducing configuration and setup work.
+Why it was introduced:
+To reduce boilerplate configuration
+To remove XML configuration
+To make Spring apps easy and fast to run
+
+Limitations of Traditional Spring Framework:
+Too much XML configuration
+Manual bean wiring
+Manual server setup (Tomcat)
+Long project setup time
+Complex dependency management
+
+Spring Framework:
+Spring Framework is a core Java framework used to build enterprise applications.
+It provides features like dependency injection and aspect-oriented programming but
+requires manual configuration and more setup effort.
+
+Spring Boot:
+Spring Boot is built on top of the Spring Framework to simplify development.
+It provides autoconfiguration, starter dependencies, and embedded servers,
+ allowing applications to run quickly with minimal setup.
+
+ @SpringBootApplication:
+ @SpringBootApplication is the main annotation in Spring Boot
+ It combines @Configuration,@EnableAutoConfiguration,@ComponentScan
+ Purpose:
+ Marks the main class
+ Enables autoconfiguration
+ Scans components automatically
+
+ Auto-Configuration:
+ Auto-configuration automatically configures beans based on
+ Dependencies present,Classpath,application.properties
+ Ex:
+ If spring-boot-starter-web is added ,Tomcat,DispatcherServlet configured automatically
+
+ How Auto-Configuration Works:
+ Checks classpath
+ Reads spring.factories / AutoConfiguration.imports
+ Uses @Conditional annotations
+ Creates beans only if needed
+
+ Starter Dependencies:
+ Avoid version conflicts
+ Reduce dependency confusion
+ Faster development
+ ex:
+ spring-boot-starter-web
+ spring-boot-starter-data-jpa
+ spring-boot-starter-security
+
+ application.properties:
+ Key–value format,Simple and easy to read
+ ex:
+ server.port=8080
+ spring.application.name=demo
+
+How Embedded Tomcat Works:
+Starts automatically when the app runs inside the JVM
+Listens on a configured port Handles HTTP requests
+
+Advantages of Spring Boot (Short Notes)
+Easy & Fast Setup->Create applications quickly with minimal configuration.
+Auto-Configuration->Automatically configures beans based on dependencies.
+Embedded Server-> No need for external Tomcat or server setup.
+Starter Dependencies->Simplifies dependency management.
+Microservices Ready->Best suited for REST APIs and microservices.
+Production Ready->Provides monitoring, logging, and health checks.
